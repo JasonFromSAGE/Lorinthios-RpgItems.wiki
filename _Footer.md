@@ -1,0 +1,1 @@
+All Lorinth plugins are the sole property of the user Lorinthio. Plugins may not be redistributed by any one person or group of persons unless given express permission from Lorinthio themselves. Lorinthio can be contacted at their discord at the link of.. http://discord.gg/3gmbcGT
