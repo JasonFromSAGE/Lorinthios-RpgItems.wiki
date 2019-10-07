@@ -53,7 +53,7 @@ Works just like the durability separator. (Ex: Health - 5 means the item gives 5
 
 **RemoveVanillaAttributes: true**
 
-Should vanilla attributes be removed?
+Should vanilla attributes be removed? If this is true, the actual vanilla values are removed, so for instance, a diamond sword, wooden sword, and stone sword will all do one damage without LRI stats, just like if you hit with your hand. Armor also becomes useless. It is useful if you only want LRI stats determining these things.
 
 **HealthScale:
 
