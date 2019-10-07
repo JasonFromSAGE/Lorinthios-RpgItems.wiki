@@ -169,6 +169,6 @@ AttributeBlacklist:
   WOODEN_SWORD:
     - Health
 ```
-In this case, Swords will never generate with PvP Defense or PvE Defense, as those are blacklisted for swords. Wooden Swords in particular will never generate with Health, but other swords can.
+In this case, Swords will never generate with PvP Defense or PvE Defense, as those are blacklisted for swords. Wooden Swords in particular will _also_ never generate with Health, as it gets both the Sword and the unique WOODEN_SWORD blacklists.
 
 With that, you are ready to generate items! Once again, to see available stats, see the [attributes](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Attributes) page. To see how to customize how items look, see the [display](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Customizing-How-Items-Look) page.
