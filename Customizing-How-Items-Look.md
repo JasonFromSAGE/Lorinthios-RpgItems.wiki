@@ -1,5 +1,5 @@
-# How to configure what generated items will look like (display.yml)
-Below is an explanation of all the options in display.yml with their default values. These determine how generated items will look. For a visual example, please see the bottom of the page. 
+# Customizing How Items Look
+The file that is responsible for customizing how items will look when they generate is the display.yml. Below is an explanation of all the options in display.yml with their default values. For a visual example, please see the bottom of the page. 
 
 **ItemGlow: true**
 
