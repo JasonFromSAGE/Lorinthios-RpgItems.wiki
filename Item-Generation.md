@@ -8,7 +8,7 @@ Item generation is a way for you to naturally generate items that drop from mobs
 
 **To see how to customize what generated items look like, see the display page.**
 
-Note: This page covers natural item generation. To generate a random item using commands, use /lri gen [level] [rarity] [hand]. To create custom, fine tuned items by hand, lore editor plugins will work. Simply give items the appropriate lore manually.
+Note: This page covers natural item generation. To generate a random item using commands, use /lri gen [level] [rarity] [hand]. To create custom, fine tuned items by hand, lore editor plugins will work. Simply give items the appropriate lore manually, but make sure you follow proper formatting. The display page has an example item for formatting reference.
 
 ### Part 1: Determining what items can generate with stats (itemgeneration.yml)
 The itemgeneration.yml is the master list of what items can generate with stats. You can fine tune how items generate in the rarity.yml which will be covered further down, but any items you want to be able to generate with stats must first be in this list. Items you want to be classified as weapons go in the WeaponList, and items you want to be classified as Armor go in the ArmorList. For vanilla items, use the item's ID (example: Wooden Sword = WOOD_SWORD). For items using custom textures, use 'ID:Durability' (Example: '276:1').
