@@ -1,4 +1,4 @@
-#How to configure what generated items will look like (display.yml)
+# How to configure what generated items will look like (display.yml)
 
 **ItemGlow: true**
 
