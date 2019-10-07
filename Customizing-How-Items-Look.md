@@ -3,7 +3,7 @@ Below is an explanation of all the options in display.yml. These determine how g
 
 **ItemGlow: true**
 
-This determines whether items will have a glow effect (an outline that can be seen through walls) when dropped on the ground. If enabled, the glow color will match the color of the rarity! If the legendary rarity is orange, items will glow orange.
+This determines whether items will have a glow effect (an outline that can be seen through walls) when dropped on the ground. If enabled, the glow color will match the color of the rarity! If the legendary rarity is orange, items will glow orange. For a list of available color codes, see [this page](https://www.digminecraft.com/lists/color_list_pc.php).
 
 **ShowDroppedItemNames: Named**
 
