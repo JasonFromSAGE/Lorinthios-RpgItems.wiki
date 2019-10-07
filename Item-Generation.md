@@ -6,9 +6,9 @@ Item generation is a way for you to naturally generate items that drop from mobs
 
 **To see what stats are available, see the [attributes](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Attributes) page.**
 
-**To see how to customize what generated items look like, see the display page.**
+**To see how to customize what generated items look like, see the [display](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Customizing-How-Items-Look-(Display)) page.**
 
-Note: This page covers natural item generation. To generate a random item using commands, use /lri gen [level] [rarity] [hand]. To create custom, fine tuned items by hand, lore editor plugins will work. Simply give items the appropriate lore manually, but make sure you follow proper formatting. The display page has an example item for formatting reference.
+Note: This page covers natural item generation. To generate a random item using commands, use /lri gen [level] [rarity] [hand]. To create custom, fine tuned items by hand, lore editor plugins will work. Simply give items the appropriate lore manually, but make sure you follow proper formatting. The [display](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Customizing-How-Items-Look-(Display)) page has an example item for formatting reference.
 
 ### Part 1: Determining what items can generate with stats (itemgeneration.yml)
 The itemgeneration.yml is the master list of what items can generate with stats. You can fine tune how items generate in the rarity.yml which will be covered further down, but any items you want to be able to generate with stats must first be in this list. Items you want to be classified as weapons go in the WeaponList, and items you want to be classified as Armor go in the ArmorList. For vanilla items, use the item's ID (example: Wooden Sword = WOOD_SWORD). For items using custom textures, use 'ID:Durability' (Example: '276:1').
@@ -33,10 +33,10 @@ After filling out the master list of eligible items in the itemgeneration.yml, t
   #This determines the name of the tier
     Display: 'Common'
     #This is what the item will say in the line of lore displaying rarity.
-    #See the display page for more information on this.
+    #See the [display](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Customizing-How-Items-Look-(Display)) page for more information on this.
     ColorCode: '&7'
     #This sets the color of the tier. For a list of minecraft color codes, see digminecraft.com/lists/color_list_pc.php.
-    #Items of this tier will generate with names of this color. See display page for more information on this.
+    #Items of this tier will generate with names of this color. See [display](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Customizing-How-Items-Look-(Display)) page for more information on this.
     Modifications: 1
     #This sets the number of modifications, or stats, an item of this tier can have. In this case, common items could not
     #generate with more than one stat. Note that if your modification has two parts (EX: Critical having both Critical
@@ -127,4 +127,4 @@ AttributeBlacklist:
 ```
 In this case, Swords will never generate with PvP Defense or PvE Defense, as those are blacklisted for swords. Wooden Swords in particular will never generate with Health, but other swords can.
 
-With that, you are ready to generate items! Once again, to see available stats, see the [attributes](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Attributes) page. To see how to customize how items look, see the display page.
+With that, you are ready to generate items! Once again, to see available stats, see the [attributes](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Attributes) page. To see how to customize how items look, see the [display](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Customizing-How-Items-Look-(Display)) page.
