@@ -33,10 +33,10 @@ After filling out the master list of eligible items in the itemgeneration.yml, t
   #This determines the name of the tier
     Display: 'Common'
     #This is what the item will say in the line of lore displaying rarity.
-    #See the [display](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Customizing-How-Items-Look) page for more information on this.
+    #See the display page for more information on this.
     ColorCode: '&7'
     #This sets the color of the tier. For a list of minecraft color codes, see digminecraft.com/lists/color_list_pc.php.
-    #Items of this tier will generate with names of this color. See [display](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Customizing-How-Items-Look) page for more information on this.
+    #Items of this tier will generate with names of this color. See the display page for more information on this.
     Modifications: 1
     #This sets the number of modifications, or stats, an item of this tier can have. In this case, common items could not
     #generate with more than one stat. Note that if your modification has two parts (EX: Critical having both Critical
