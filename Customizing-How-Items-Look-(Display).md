@@ -1,4 +1,5 @@
 # How to configure what generated items will look like (display.yml)
+Below is an explanation of all the options in display.yml. These determine how generated items will look. For a visual example, please see the bottom of the page.
 
 **ItemGlow: true**
 
@@ -66,3 +67,6 @@ If you give players a lot of health, the amount of hearts they have can get out 
 **Activation: Greater**
 
 Should the scale always be active, (Always), or only active once you have more hearts than the scale (Greater)
+
+## Visual Example:
+![Example Item](https://i.imgur.com/wYCbML5.png)
