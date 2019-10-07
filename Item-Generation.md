@@ -4,9 +4,11 @@
 
 Item generation is a way for you to naturally generate items that drop from mobs on your server. You can make it so mobs drop various rarities of items with randomly generated stats, and configure it to your hearts content. There are a few different configuration files responsible for making this happen, so they will be explained below one by one.
 
-**To see what stats are available, see the  [attributes](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Attributes) page.**
+**To see what stats are available, see the [attributes](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Attributes) page.**
 
 **To see how to customize what generated items look like, see the display page.**
+
+Note: This page covers natural item generation. To generate an item manually, use the command /lri gen [level] [rarity] [hand]. To create custom, fine tuned items by hand, lore editor plugins will work. Simply give items the appropriate lore manually.
 
 ### Part 1: Determining what items can generate with stats (itemgeneration.yml)
 The itemgeneration.yml is the master list of what items can generate with stats. You can fine tune how items generate in the rarity.yml which will be covered further down, but any items you want to be able to generate with stats must first be in this list. Items you want to be classified as weapons go in the WeaponList, and items you want to be classified as Armor go in the ArmorList. For vanilla items, use the item's ID (example: Wooden Sword = WOOD_SWORD). For items using custom textures, use 'ID:Durability' (Example: '276:1').
@@ -114,7 +116,7 @@ Custom:
       Damage: 10.0-12.0
 ```
 In this example, wooden swords always give an extra 3-4 damage no matter what their stats are until level 20, where they give an extra 5-10 instead. Leather Armor always gives 3-5 defense and 1-3 movement speed. Since no other levels are set, those values will be used no matter what the item level is. For custom textured items, use the custom section as the example shows.
-Below the innate stats section is the blacklist.
+Below the innate stats section is the blacklist. See the example below for how to use it.
 ```yml
 AttributeBlacklist:
   Sword:
@@ -124,3 +126,5 @@ AttributeBlacklist:
     - Health
 ```
 In this case, Swords will never generate with PvP Defense or PvE Defense, as those are blacklisted for swords. Wooden Swords in particular will never generate with Health, but other swords can.
+
+With that, you are ready to generate items! Once again, to see available stats, see the [attributes](https://github.com/JasonFromSAGE/Lorinthios-RpgItems/wiki/Attributes) page. To see how to customize how items look, see the display page.
