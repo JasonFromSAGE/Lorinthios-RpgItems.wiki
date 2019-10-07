@@ -93,3 +93,34 @@ RarityChance:
 Note that the levels of items depend on the level of mobs that drop them. This works with LorinthsRPGMobs or MythicMobs, and is set in config.yml with "MonsterLevelHook." Crafted items depend on your location in the world. If using LorinthsRPGMobs and zombies at 5,000 blocks out are level 50, their drops will also be level 50. If you stand at 5,000 blocks out and craft a diamond sword, it will also be level 50.
 
 ### Part 3: Innate and blacklisted attributes (materials.yml)
+You may decide that you want certain stats to only generate on certain items, for instance you only want health on armor, or only want critical chance on swords. You may also decide you want all diamond swords to naturally give you some extra
+damage irregardless of what stats they generate with. To accomplish either of these tasks, you use the materials.yml.
+Let us take a look at an example below:
+```yml
+Weapon:
+  Wood:
+    1:
+      Damage: 3.0-4.0
+    20:
+      Damage: 5.0-10.0
+Armor:
+  Leather:
+    1:
+      Defense: 3.0-5.0
+      MovementSpeed: 1.0-3.0
+Custom:
+  '276:1':
+    1:
+      Damage: 10.0-12.0
+```
+In this example, wooden swords always give an extra 3-4 damage no matter what their stats are until level 20, where they give an extra 5-10 instead. Leather Armor always gives 3-5 defense and 1-3 movement speed. Since no other levels are set, those values will be used no matter what the item level is. For custom textured items, use the custom section as the example shows.
+Below the innate stats section is the blacklist.
+```yml
+AttributeBlacklist:
+  Sword:
+    - PvPDefense
+    - PvEDefense
+  WOODEN_SWORD:
+    - Health
+```
+In this case, Swords will never generate with PvP Defense or PvE Defense, as those are blacklisted for swords. Wooden Swords in particular will never generate with Health, but other swords can.
