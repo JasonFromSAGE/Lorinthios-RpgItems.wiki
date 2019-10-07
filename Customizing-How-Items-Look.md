@@ -16,6 +16,7 @@ This determines what locale LangUtils will use for the names.
 **Name: '{rarityColor}{prefix} {name} {suffix}'**
 
 When items generate, this determines what their name will look like. You can remove any of these variables if you wish.
+
 Variables: 
 1. {rarityColor}: this will grab the color of a rarity (set in rarity.yml) and make items of that rarity use that color for their names. If legendary rarity is orange, legendary items will have orange names.
 2. {prefix}: Every stat has a prefix and a suffix. If you include the {prefix} variable, generated items will have the prefix set in modifications.yml as the first part of their name.
