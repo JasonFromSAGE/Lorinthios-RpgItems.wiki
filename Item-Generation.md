@@ -92,7 +92,7 @@ RarityChance:
       Common: 200 #(200/220 = 90.9%)
       Uncommon: 20 #(20/220 = 9.09%)
 ```
-Note that the levels of items depend on the level of mobs that drop them. This works with LorinthsRPGMobs or MythicMobs, and is set in config.yml with "MonsterLevelHook." Crafted items depend on your location in the world. If using LorinthsRPGMobs and zombies at 5,000 blocks out are level 50, their drops will also be level 50. If you stand at 5,000 blocks out and craft a diamond sword, it will also be level 50.
+Note that the levels of items depend on the level of mobs that drop them. This works with LorinthsRPGMobs or MythicMobs, and is set in config.yml with "MonsterLevelHook." Crafted items depend on the player's level who crafts then. You can set what plugin determines player level with the "LevelHook" option in the config.yml. Current options include Vanilla, BuiltIn, Heroes, BattleStats, and SkillAPI. Vanilla uses Minecraft experience/levels. BuiltIn uses the experience.yml. The rest are other plugins.
 
 ### Part 3: Innate and blacklisted attributes (materials.yml)
 You may decide that you want certain stats to only generate on certain items, for instance you only want health on armor, or only want critical chance on swords. You may also decide you want all diamond swords to naturally give you some extra
