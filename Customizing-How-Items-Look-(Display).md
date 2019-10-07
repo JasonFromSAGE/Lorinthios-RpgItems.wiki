@@ -1,12 +1,4 @@
-# Item Generation #
-
-### What is Item Generation? ###
-
-Item generation is a way for you to naturally generate items that drop from mobs on your server. You can make it so mobs drop various rarities of items with randomly generated stats, and configure it to your hearts content. There are a few different configuration files responsible for making this happen, so they will be explained below one by one.
-
-Before we begin, it is important that you look at the "attributes.yml" explanation first!
-
-### Part 1: How to configure what generated items will look like (display.yml)
+#How to configure what generated items will look like (display.yml)
 
 **ItemGlow: true**
 
